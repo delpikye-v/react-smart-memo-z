@@ -1,0 +1,57 @@
+{
+  "name": "react-smart-memo-z",
+  "version": "1.0.0",
+  "description": "Smart memoization utilities for React. Prevent unnecessary re-renders by tracking actual prop usage, with selector-based and auto-tracking support.",
+  "main": "build/index.js",
+  "module": "build/index.esm.js",
+  "types": "build/index.d.ts",
+  "files": [
+    "build"
+  ],
+  "scripts": {
+    "clean": "rimraf ./build",
+    "build": "rollup -c",
+    "cb": "npm run clean && npm run build",
+    "prepublishOnly": "npm run build"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/delpikye-v/react-smart-memo-z.git"
+  },
+  "homepage": "https://github.com/delpikye-v/react-smart-memo-z#readme",
+  "keywords": [
+    "react",
+    "react-memo",
+    "use-memo",
+    "use-callback",
+    "memoization",
+    "performance",
+    "render-optimization",
+    "smart-memo",
+    "react-hooks",
+    "react-utils",
+    "react-smart-memo",
+    "proxy",
+    "optimization"
+  ],
+  "author": "Delpi.Kye",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/delpikye-v/react-smart-memo-z/issues"
+  },
+  "peerDependencies": {
+    "react": ">=17"
+  },
+  "devDependencies": {
+    "@rollup/plugin-commonjs": "^17.1.0",
+    "@rollup/plugin-node-resolve": "^11.2.1",
+    "@types/react": "^17.0.2",
+    "rimraf": "^3.0.2",
+    "rollup": "^2.56.3",
+    "rollup-plugin-peer-deps-external": "^2.2.4",
+    "rollup-plugin-terser": "^7.0.2",
+    "rollup-plugin-typescript2": "^0.29.0",
+    "tslib": "^2.3.1",
+    "typescript": "^4.4.2"
+  }
+}
